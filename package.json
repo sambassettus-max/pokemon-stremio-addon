@@ -1,0 +1,1 @@
+{"description":"Personal Stremio catalog addon: all Pokemon series and movies in one place (catalog only, IMDb IDs).","engines":{"node":">=20"},"main":"index.js","name":"pokemon-collection-stremio-addon","scripts":{"start":"node index.js"},"version":"1.0.0"}
